@@ -30,6 +30,7 @@
     - [2.2 Работа по HTTP](#22-работа-по-http)
   - [2.1 Добавление зависимости в проект](#21-добавление-зависимости-в-проект)
     - [2.1.1 Использование xcframework](#211-использование-xcframework)
+    - [2.1.2 Использование Swift Package Manager](#212-использование-swift-package-manager)
 - [Инициализация](#инициализация)
   - [3. Инициализация SDK](#3-инициализация-sdk)
     - [3.1 Импорт SDK](#31-импорт-sdk)
@@ -162,6 +163,12 @@ Push SDK предназначен для:
 #### 2.1.1 Использование xcframework
 
 Можно подключить SDK вручную. Для этого в проект необходимо добавить файл `OrgPushSDK.xcframework`
+
+#### 2.1.2 Использование Swift Package Manager
+
+1. В Xcode откройте **File → Add Package Dependencies…** и укажите URL репозитория `https://github.com/wingssoft/OrgPushSdk.git`.
+2. В поле **Dependency Rule** выберите **Branch** и введите `domrf/4.3.0.1`.
+3. Нажмите **Add Package** и добавьте продукт `OrgPushSDK` в таргеты основного приложения и Notification Service Extension.
 
 ## Инициализация
 
